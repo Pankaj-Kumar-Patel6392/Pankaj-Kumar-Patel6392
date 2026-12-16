@@ -9,6 +9,12 @@ Building scalable, secure and reliable software solutions.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+Development+with+Java;Building+RESTful+APIs+with+Spring+Boot;Microservices+Architecture;Full+Stack+Development+with+Angular" />
 
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=Pankaj-Kumar-Patel6392&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+
+</div>
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pankaj-Kumar-Patel6392)
 
 </div>
