@@ -1,13 +1,15 @@
 
 <div align="center">
 
-# Hi 👋, I'm Pankaj Kumar Patel
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Pankaj%20Kumar%20Patel&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-### Java Full Stack Developer | Spring Boot | Microservices | Angular
+### Java | Spring Boot | Microservices | Angular
 
-Building scalable backend services and modern web applications.
+Building scalable, secure and reliable software solutions.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+%26+Microservices;REST+API+Development;Angular+%26+Full+Stack+Development" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+Development+with+Java;Building+RESTful+APIs+with+Spring+Boot;Microservices+Architecture;Full+Stack+Development+with+Angular" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pankaj-Kumar-Patel6392)
 
 </div>
 
@@ -15,67 +17,102 @@ Building scalable backend services and modern web applications.
 
 ## 👨‍💻 About Me
 
-- 💼 Java Full Stack Developer
-- ☕ Experienced in Java, Spring Boot and Microservices.
-- 🔐 Knowledge of Spring Security, JWT and RBAC.
-- 🔄 Experienced in REST API development and integration.
+Hello! I'm **Pankaj Kumar Patel**, a Java Full Stack Developer passionate about developing scalable backend applications and modern web solutions.
+
+- 💻 Developing applications using Java and Spring Boot.
+- ⚙️ Building RESTful APIs and Microservices.
+- 🔐 Implementing authentication and authorization using Spring Security and JWT.
 - 🗄️ Working with MySQL, Hibernate and JPA.
-- 🎨 Familiar with Angular and frontend development.
-- 🚀 Interested in building scalable and reliable applications.
-- 📚 Always learning new technologies and improving my skills.
+- 🎨 Developing frontend applications using Angular.
+- 🔄 Exploring event-driven architecture with Apache Kafka.
+- 🚀 Focused on writing clean, maintainable and efficient code.
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Technical Expertise
 
-**Languages**
-  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<div align="center">
 
-**Backend Development**
+### Programming Languages
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,javascript,typescript" />
 
-**Frontend Development**
+### Backend Development
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
 
-**Database & Tools**
+### Frontend Development
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+<img src="https://skillicons.dev/icons?i=angular,html,css" />
+
+### Database & Messaging
+
+<img src="https://skillicons.dev/icons?i=mysql,redis,kafka" />
+
+### DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,jenkins,docker,aws,postman,idea" />
+
+</div>
+
+---
+
+## 💼 Core Competencies
+
+| Area | Technologies |
+|---|---|
+| Backend | Java, Spring Boot, Spring MVC |
+| Security | Spring Security, JWT, RBAC |
+| Architecture | Microservices, REST APIs |
+| ORM | Hibernate, Spring Data JPA |
+| Database | MySQL |
+| Messaging | Apache Kafka |
+| Frontend | Angular, TypeScript |
+| Tools | Git, Maven, Jenkins, Docker |
+| Cloud | AWS |
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technology |
-|---|---|---|
-| Healthcare Patient Management System | Healthcare application | Java, Spring Boot, MySQL |
-| Integrated Eligibility System | Government benefits eligibility platform | Java, Spring Boot, Microservices |
-| Microservices Repository | Microservices implementation | Spring Boot, Spring Cloud |
+### 01. Healthcare Patient Management System
+Healthcare application focused on managing patient-related information and healthcare workflows.
+
+**Tech Stack:** Java, Spring Boot, REST APIs, MySQL, Hibernate.
+
+### 02. Integrated Eligibility System (IES)
+A government benefits eligibility platform designed to validate citizen applications and determine eligibility for different benefit schemes.
+
+**Tech Stack:** Java, Spring Boot, Microservices, Spring Security, MySQL, Kafka.
+
+### 03. Microservices Repository
+Hands-on implementation and exploration of Microservices architecture and Spring Cloud components.
+
+**Tech Stack:** Java, Spring Boot, Eureka, API Gateway, OpenFeign.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Pankaj-Kumar-Patel6392&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pankaj-Kumar-Patel6392&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pankaj-Kumar-Patel6392&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pankaj-Kumar-Patel6392&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Pankaj-Kumar-Patel6392&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pankaj-Kumar-Patel6392&theme=tokyo-night&hide_border=true" width="100%"/>
 
 </div>
 
@@ -83,8 +120,10 @@ Building scalable backend services and modern web applications.
 
 <div align="center">
 
-### 💬 Let's Connect and Build Something Great!
+### 🤝 Let's Connect
 
-⭐ Thanks for visiting my profile!
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%"/>
 
 </div>
